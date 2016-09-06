@@ -1,5 +1,4 @@
 Welcome to the plone.app.mosaic wiki!
 
-## Performance
+## Roadmap
 
-[Profile with mosaic](cprofile-mosaic)
