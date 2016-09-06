@@ -13,7 +13,7 @@ Make Mosaic and its dependencies part of Plone core. Do it step by step and not 
 ## Overview
 
 - Change content layout registration to FTI
-    - deprecate old way to to register
+    - deprecate old way to to register: https://github.com/plone/plone.app.mosaic/issues/262
 
 - Start with plone.app.tiles, plone.app.blocks in a plip that just includes them into plone with no OOTB integration.
     - merge plone.app.blocks into plone.app.tiles
